@@ -1,7 +1,7 @@
 {
- "anclaje": 19.0317,
- "asof": "2026-11-27T12:25",
- "cierreAnterior": 19.7113,
+ "anclaje": 19.1358,
+ "asof": "2026-11-30T06:01",
+ "cierreAnterior": 19.65,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.7203,
- "fixFecha": "2026-11-26",
+ "fix": 19.6598,
+ "fixFecha": "2026-11-27",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-11-12",
-   "valor": 18.6188
-  },
   {
    "fecha": "2026-11-13",
    "valor": 18.5525
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-11-26",
    "valor": 19.7203
+  },
+  {
+   "fecha": "2026-11-27",
+   "valor": 19.6598
   }
  ],
- "fuente": "Bloomberg Línea 19.6335 (~12:25 CDMX, apertura 19.7114, rango 19.4726-19.7369, cierre previo 19.7113); fuentes de la mañana más tempranas: Banco Base vía ADN 19.53 (09:00), Tribuna 19.5194 (06:28) — difieren por la hora. FIX vigente 26 nov (19.7203); FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Infobae 19.72 apertura (06:01 CDMX, +0.33% vs cierre 19.65), coincide con Milenio/Bloomberg 19.72; El Comercio interbancario más temprano 19.661-19.667 (difiere por la hora). FIX vigente 27 nov (19.6598); FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.4726,
-  19.7369
+  19.661,
+  19.72
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.6335,
+ "spot": 19.72,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

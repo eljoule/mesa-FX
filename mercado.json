@@ -1,7 +1,7 @@
 {
- "anclaje": 19.1358,
- "asof": "2026-11-30T07:00",
- "cierreAnterior": 19.629,
+ "anclaje": 19.2532,
+ "asof": "2026-12-01T06:16",
+ "cierreAnterior": 19.69,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.6598,
- "fixFecha": "2026-11-27",
+ "fix": 19.7268,
+ "fixFecha": "2026-11-30",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-11-13",
-   "valor": 18.5525
-  },
   {
    "fecha": "2026-11-17",
    "valor": 18.4677
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-11-27",
    "valor": 19.6598
+  },
+  {
+   "fecha": "2026-11-30",
+   "valor": 19.7268
   }
  ],
- "fuente": "Tribuna 19.689 (07:00 CDMX; apertura 19.65, cierre previo 19.629, rango 19.6224-19.7443); coincide con UnoTV 19.65 (07:44) y Publimetro 19.64. FIX vigente 27 nov (19.6598); FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Infobae 19.59 apertura (06:16 CDMX; cierre previo 19.69, -0.51%); coincide con El Comercio 19.5924. Rango aprox. (apertura-cierre previo). FIX vigente 30 nov (19.7268); FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.6224,
-  19.7443
+  19.5924,
+  19.69
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.689,
+ "spot": 19.5924,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

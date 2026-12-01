@@ -1,6 +1,6 @@
 {
  "anclaje": 19.2532,
- "asof": "2026-12-01T06:16",
+ "asof": "2026-12-01T07:50",
  "cierreAnterior": 19.69,
  "eventos": [
   {
@@ -110,7 +110,7 @@
    "valor": 19.7268
   }
  ],
- "fuente": "Infobae 19.59 apertura (06:16 CDMX; cierre previo 19.69, -0.51%); coincide con El Comercio 19.5924. Rango aprox. (apertura-cierre previo). FIX vigente 30 nov (19.7268); FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Publimetro/Bloomberg Línea 19.6306 (07:50 CDMX); verificado con Infobae/El Imparcial apertura 19.59 (06:16, cierre previo 19.69). FIX vigente 30 nov 19.7268; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
   19.5924,
   19.69
@@ -119,7 +119,7 @@
   18.45,
   18.6
  ],
- "spot": 19.5924,
+ "spot": 19.6306,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

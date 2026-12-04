@@ -1,7 +1,7 @@
 {
  "anclaje": 19.5309,
- "asof": "2026-12-04T06:16",
- "cierreAnterior": 19.68,
+ "asof": "2026-12-04T12:45",
+ "cierreAnterior": 19.6958,
  "eventos": [
   {
    "confirmado": true,
@@ -110,16 +110,16 @@
    "valor": 19.6772
   }
  ],
- "fuente": "Infobae/Dow Jones 19.85 (06:16 CDMX, +0.87% vs cierre previo 19.68); Milenio/Bloomberg apertura 19.83; Heraldo Binario/Investing 19.7177 ~05:30 (apertura 19.666), diferencia por hora. FIX vigente 3 dic 19.6772 (Banxico); FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Bloomberg Línea 19.7873 (12:45 CDMX, +0.46% vs cierre 19.6958, rango 19.682-19.869); La Razón ~19.81 intradía tras NFP; apertura Dow Jones 19.85 (06:16). FIX vigente 3 dic 19.6772; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.666,
-  19.85
+  19.682,
+  19.869
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.85,
+ "spot": 19.7873,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

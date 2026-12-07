@@ -1,7 +1,7 @@
 {
  "anclaje": 19.6028,
- "asof": "2026-12-07T06:16",
- "cierreAnterior": 19.77,
+ "asof": "2026-12-07T07:40",
+ "cierreAnterior": 19.755,
  "eventos": [
   {
    "confirmado": true,
@@ -110,10 +110,10 @@
    "valor": 19.7427
   }
  ],
- "fuente": "Infobae/Dow Jones apertura 19.79 (06:16 CDMX, +0.07% vs cierre 19.77); El Comercio apertura 19.77 (05:00). Rango = cotizaciones de apertura. FIX vigente 4 dic 19.7427; FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Tribuna 7 dic: spot 19.7901 (+0.18% vs cierre 19.755), apertura 19.7399, rango 19.7339-19.8408; Bloomberg Línea (07:40 CDMX) rango 19.7335-19.8403 coincide, último 19.8568 inconsistente con su rango. FIX vigente 4 dic 19.7427; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.77,
-  19.79
+  19.7339,
+  19.8408
  ],
  "soporte": [
   18.45,

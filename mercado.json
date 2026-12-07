@@ -1,7 +1,7 @@
 {
- "anclaje": 19.5309,
- "asof": "2026-12-04T12:45",
- "cierreAnterior": 19.6958,
+ "anclaje": 19.6028,
+ "asof": "2026-12-07T06:16",
+ "cierreAnterior": 19.77,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.6772,
- "fixFecha": "2026-12-03",
+ "fix": 19.7427,
+ "fixFecha": "2026-12-04",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-11-20",
-   "valor": 19.0228
-  },
   {
    "fecha": "2026-11-23",
    "valor": 19.1648
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-12-03",
    "valor": 19.6772
+  },
+  {
+   "fecha": "2026-12-04",
+   "valor": 19.7427
   }
  ],
- "fuente": "Bloomberg Línea 19.7873 (12:45 CDMX, +0.46% vs cierre 19.6958, rango 19.682-19.869); La Razón ~19.81 intradía tras NFP; apertura Dow Jones 19.85 (06:16). FIX vigente 3 dic 19.6772; FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Infobae/Dow Jones apertura 19.79 (06:16 CDMX, +0.07% vs cierre 19.77); El Comercio apertura 19.77 (05:00). Rango = cotizaciones de apertura. FIX vigente 4 dic 19.7427; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.682,
-  19.869
+  19.77,
+  19.79
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.7873,
+ "spot": 19.79,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

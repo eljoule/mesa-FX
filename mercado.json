@@ -1,7 +1,7 @@
 {
- "anclaje": 19.7232,
- "asof": "2026-12-09T08:59",
- "cierreAnterior": 19.8546,
+ "anclaje": 19.7287,
+ "asof": "2026-12-10T06:50",
+ "cierreAnterior": 19.774,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.9158,
- "fixFecha": "2026-12-08",
+ "fix": 19.759,
+ "fixFecha": "2026-12-09",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-11-25",
-   "valor": 19.704
-  },
   {
    "fecha": "2026-11-26",
    "valor": 19.7203
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-12-08",
    "valor": 19.9158
+  },
+  {
+   "fecha": "2026-12-09",
+   "valor": 19.759
   }
  ],
- "fuente": "La Jornada vía Infobae 9 dic 08:59 CDMX: 19.8216 (apertura Dow Jones 19.81); verificado con Tribuna 9 dic: 19.8081, cierre previo 19.8546, rango 19.8040-19.8807. FIX vigente 8 dic 19.9158 (Banxico); FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "Infobae (Dow Jones) 10 dic apertura ~06:50 CDMX: 19.81, cierre previo 19.77; verificado con Potosinoticias/Clarín 10 dic: ~19.82 (Milenio interbancario apertura 19.82). Cierre Banxico 9 dic 19.7740. FIX vigente 9 dic 19.7590 (DOF 10 dic); FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.804,
-  19.8807
+  19.81,
+  19.82
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.8216,
+ "spot": 19.81,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

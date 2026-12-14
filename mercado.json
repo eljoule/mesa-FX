@@ -1,7 +1,7 @@
 {
- "anclaje": 19.7437,
- "asof": "2026-12-11T06:38",
- "cierreAnterior": 20.005,
+ "anclaje": 19.77,
+ "asof": "2026-12-14T06:53",
+ "cierreAnterior": 19.815,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.8703,
- "fixFecha": "2026-12-10",
+ "fix": 19.9222,
+ "fixFecha": "2026-12-11",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-11-27",
-   "valor": 19.6598
-  },
   {
    "fecha": "2026-11-30",
    "valor": 19.7268
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-12-10",
    "valor": 19.8703
+  },
+  {
+   "fecha": "2026-12-11",
+   "valor": 19.9222
   }
  ],
- "fuente": "Tribuna 11 dic 06:38 CDMX: spot 19.9211, apertura 20.0105, cierre previo 20.005, rango 19.8993-20.0855; verificado con La Razón 11 dic ~19.92. FIX vigente 10 dic 19.8703; FIX de hoy aún no publicado (12:53 CDMX, <13:00)",
+ "fuente": "Tribuna 14 dic (primeras operaciones, consultado 06:53 CDMX): spot 19.9725, apertura 19.8204, cierre previo 19.815, rango 19.8196-19.9761; verificado con Infobae 14 dic 06:16 CDMX 19.95. FIX vigente 11 dic 19.9222; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
-  19.8993,
-  20.0855
+  19.8196,
+  19.9761
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.9211,
+ "spot": 19.9725,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

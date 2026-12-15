@@ -1,7 +1,7 @@
 {
  "anclaje": 19.7846,
- "asof": "2026-12-15T06:50",
- "cierreAnterior": 19.795,
+ "asof": "2026-12-15T11:21",
+ "cierreAnterior": 19.8111,
  "eventos": [
   {
    "confirmado": true,
@@ -110,16 +110,16 @@
    "valor": 19.8735
   }
  ],
- "fuente": "Tribuna 15 dic (mañana, ~06:50 CDMX): spot 19.7963, apertura 19.803, cierre previo 19.795, rango 19.7494-19.8488; verificado con Infobae 15 dic 06:16 CDMX 19.80 (Dow Jones). FIX vigente 14 dic 19.8735; FIX de hoy aún no publicado (<13:00 CDMX)",
+ "fuente": "El Financiero 15 dic 11:21 CDMX: spot 19.84 (Bloomberg); verificado con Infobae/El Economista 15 dic 09:12 CDMX 19.8785 (se usa el más reciente). Cierre previo 19.8111, mínimo 19.7494 (Tribuna, temprano), máximo observado 19.8785. FIX vigente 14 dic 19.8735; FIX de hoy aún no publicado (<13:00 CDMX)",
  "rangoDia": [
   19.7494,
-  19.8488
+  19.8785
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.7963,
+ "spot": 19.84,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

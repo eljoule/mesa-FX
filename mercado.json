@@ -1,6 +1,6 @@
 {
  "anclaje": 19.9192,
- "asof": "2026-12-23T06:16",
+ "asof": "2026-12-23T10:30",
  "cierreAnterior": 19.9619,
  "eventos": [
   {
@@ -110,16 +110,16 @@
    "valor": 19.964
   }
  ],
- "fuente": "Infobae/Dow Jones 23 dic 06:16 CDMX (hora de la nota): 20.00 redondeado, +0.18%; verificado con Bloomberg Línea 23 dic 01:00 CDMX (19.9789), cierre previo 19.9619. Rango parcial de ambas fuentes. FIX vigente 22 dic 19.9640; FIX de hoy aún no (<13:00 CDMX)",
+ "fuente": "El Financiero/Bloomberg 23 dic 10:30 CDMX (hora de la nota): 19.88, -0.36%; verificado con Bloomberg Línea 10:45 CDMX (19.8561). Cierre previo 19.9619 (Bloomberg Línea). Rango parcial: máx 20.09 (Expansión/Banco Base 09:33), mín = spot. FIX vigente 22 dic 19.9640; FIX de hoy aún no (<13:00 CDMX)",
  "rangoDia": [
-  19.9433,
-  20.0
+  19.88,
+  20.09
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 20.0,
+ "spot": 19.88,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

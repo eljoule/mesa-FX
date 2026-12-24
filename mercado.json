@@ -1,7 +1,7 @@
 {
- "anclaje": 19.9192,
- "asof": "2026-12-23T10:30",
- "cierreAnterior": 19.9619,
+ "anclaje": 19.934,
+ "asof": "2026-12-24T06:05",
+ "cierreAnterior": 19.911,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.964,
- "fixFecha": "2026-12-22",
+ "fix": 19.9072,
+ "fixFecha": "2026-12-23",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-12-09",
-   "valor": 19.759
-  },
   {
    "fecha": "2026-12-10",
    "valor": 19.8703
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-12-22",
    "valor": 19.964
+  },
+  {
+   "fecha": "2026-12-23",
+   "valor": 19.9072
   }
  ],
- "fuente": "El Financiero/Bloomberg 23 dic 10:30 CDMX (hora de la nota): 19.88, -0.36%; verificado con Bloomberg Línea 10:45 CDMX (19.8561). Cierre previo 19.9619 (Bloomberg Línea). Rango parcial: máx 20.09 (Expansión/Banco Base 09:33), mín = spot. FIX vigente 22 dic 19.9640; FIX de hoy aún no (<13:00 CDMX)",
+ "fuente": "Tribuna 24 dic 06:05 CDMX: 19.9697; verificado con Infobae/Dow Jones (19.97, nota 06:16 CDMX) y Bloomberg Línea 06:05 CDMX (19.9605). Cierre previo 19.9110 (Bloomberg Línea e Infobae; Tribuna da 19.892). Rango parcial de Tribuna. FIX vigente 23 dic 19.9072 (Banxico); FIX de hoy aún no (<13:00 CDMX)",
  "rangoDia": [
-  19.88,
-  20.09
+  19.8852,
+  20.0043
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.88,
+ "spot": 19.9697,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

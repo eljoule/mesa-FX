@@ -1,6 +1,6 @@
 {
- "anclaje": 19.9321,
- "asof": "2026-12-28T05:59",
+ "anclaje": 19.9314,
+ "asof": "2026-12-28T09:39",
  "cierreAnterior": 19.846,
  "eventos": [
   {
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.851,
- "fixFecha": "2026-12-24",
+ "fix": 19.9152,
+ "fixFecha": "2026-12-28",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-12-11",
-   "valor": 19.9222
-  },
   {
    "fecha": "2026-12-14",
    "valor": 19.8735
@@ -108,9 +104,13 @@
   {
    "fecha": "2026-12-24",
    "valor": 19.851
+  },
+  {
+   "fecha": "2026-12-28",
+   "valor": 19.9152
   }
  ],
- "fuente": "Tribuna 28 dic 05:59 CDMX: 19.966 (apertura 19.85, cierre previo 19.846, rango 19.8517-19.9992); Infobae/Dow Jones 06:16 CDMX: apertura 19.96 (cierre previo 19.85). FIX 24 dic 19.851 (Banxico); aún sin FIX de hoy",
+ "fuente": "El Informador 28 dic, publicado 09:39 CDMX: ~19.93 (hora de la nota, no de la cotización); cierre previo y rango: Tribuna 05:59 CDMX (19.846; 19.8517-19.9992). FIX 28 dic 19.9152 (Banxico)",
  "rangoDia": [
   19.8517,
   19.9992
@@ -119,7 +119,7 @@
   18.45,
   18.6
  ],
- "spot": 19.966,
+ "spot": 19.93,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [

@@ -1,7 +1,7 @@
 {
- "anclaje": 19.9314,
- "asof": "2026-12-29T10:21",
- "cierreAnterior": 19.87,
+ "anclaje": 19.9329,
+ "asof": "2026-12-30T06:25",
+ "cierreAnterior": 19.89,
  "eventos": [
   {
    "confirmado": true,
@@ -65,14 +65,10 @@
   "2027-02-15",
   "2027-03-15"
  ],
- "fix": 19.9152,
- "fixFecha": "2026-12-28",
+ "fix": 19.8885,
+ "fixFecha": "2026-12-29",
  "fixHoy": null,
  "fixes": [
-  {
-   "fecha": "2026-12-14",
-   "valor": 19.8735
-  },
   {
    "fecha": "2026-12-15",
    "valor": 19.8737
@@ -108,18 +104,22 @@
   {
    "fecha": "2026-12-28",
    "valor": 19.9152
+  },
+  {
+   "fecha": "2026-12-29",
+   "valor": 19.8885
   }
  ],
- "fuente": "Players of Life 29 dic, publicada 10:21 CDMX: 19.8703 (cierre previo 19.87, apertura 19.8693, rango 19.8149-19.9311); La Opinión 10:56 CDMX: 19.86 (Dow Jones). FIX 28 dic 19.9152 (Banxico)",
+ "fuente": "Tribuna 30 dic, publicada 06:25 CDMX: 19.9460 (rango 19.8950-19.9635); Infobae/Dow Jones 06:16 CDMX: 19.94 (cierre previo 19.89). FIX 29 dic 19.8885 (Banxico)",
  "rangoDia": [
-  19.8149,
-  19.9311
+  19.895,
+  19.9635
  ],
  "soporte": [
   18.45,
   18.6
  ],
- "spot": 19.8703,
+ "spot": 19.946,
  "tasaMXN": 6.5,
  "tasaUSD": 3.9,
  "techo": [
